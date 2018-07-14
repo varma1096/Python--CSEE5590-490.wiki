@@ -39,3 +39,23 @@ Used the Diabetes dataset and executed using four different combinations and the
 	Code : 
 
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab1%20_%20deep%20learning/screenshots/logistic/q1_code1.jpeg)
+
+![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab1%20_%20deep%20learning/screenshots/logistic/q1_code2.jpeg)
+
+![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab1%20_%20deep%20learning/screenshots/logistic/set1__1.png)
+
+![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab1%20_%20deep%20learning/screenshots/logistic/set1loss.PNG)
+
+![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab1%20_%20deep%20learning/screenshots/logistic/set2__1.png)
+
+![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab1%20_%20deep%20learning/screenshots/logistic/Set2Loss.PNG)
+
+![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab1%20_%20deep%20learning/screenshots/logistic/set3__1.png)
+
+![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab1%20_%20deep%20learning/screenshots/logistic/set3loss.PNG)
+
+![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab1%20_%20deep%20learning/screenshots/logistic/set4__1.png)
+
+![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab1%20_%20deep%20learning/screenshots/logistic/set4loss.PNG)
+
+![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab1%20_%20deep%20learning/screenshots/logistic/Graph.PNG)
