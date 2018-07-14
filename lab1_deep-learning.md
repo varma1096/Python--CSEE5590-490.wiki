@@ -5,12 +5,18 @@ Question 1 :
 
 INTRODUCTION:
 Logistic regression is another technique borrowed by machine learning from the field of statistics used for binary classification problems.
+
+
 Objective:
 To implement the Logistic Regression with data set and generate a graph in tensorboard each time by changing the parameters like learning rate, training epochs , number of steps and observe the results.
+
+
 Methods: 
 1.Using entropy to minimize error. 
 2.Using Different Optimizers
 3.Constructing the model using Softmax.
+
+
 Workflow:
 1.Reading the data set.
 2.Defining the model 
@@ -18,6 +24,8 @@ Workflow:
 4.Running the Optimizer and computing Average loss and average cost.
 5. Testing the model and calculating accuracy.
 6.Generating a graph and changing the hyper parameters to test the model again.
+
+
 Dataset : 
 Used the Diabetes dataset.
 Parameters:
