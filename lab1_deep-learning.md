@@ -75,16 +75,25 @@ By adjusting the parameters, We obtained an accuracy of 92.8 when the learning r
 
 
 Question 2:
+
+Implement the Word Embeddings with new data set which is not used in classShow the results in TensorBoardChange the hyperparameter and compare the result
+
 INTRODUCTION:
 
 Word embeddings are a modern approach for representing text in natural language processing. Embedding algorithms like word2vec and GloVe are key to the state-of-the-art results achieved by neural network models on natural language processing problems like machine translation.
+
+
 Objective:
 To implement the Word Embeddings with data set and generate a graph in tensorboard each time by changing the parameters like learning rate, training epochs , number of steps and observe the results.
+
+
 Approach: 
 1.Build Word Counts and Create Word data and Vocab. 
 2. Embeddings for input.
 3.Trying out Different Optimizers for best results.
 4.Cosine Similarities.
+
+
 Workflow:
 1.Reading the data set.
 2. Turning the already created Word Data and Vocab into a numpy array.
@@ -92,6 +101,8 @@ Workflow:
 4.Running the Optimizer and computing Average NCE loss for the batch.
 5. Computing Cosine similarity between minibatch examples and all embeddings.
 6.Visualizing the results and changing the hyper parameters to test the model again.
+
+
 Dataset : 
 Created a own dataset to implement this task. 
 Parameters:
@@ -101,6 +112,7 @@ Parameters:
 • Embedding_Size
 • Vocab_size
 • Display_step
+
 
 Evaluation and Discussion:
 Used the own dataset and applied different combinations of hyper parameters with different optimizers.
