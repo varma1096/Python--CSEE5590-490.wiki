@@ -37,3 +37,5 @@ Parameters:
 Evaluation and Discussion:
 Used the Diabetes dataset and executed using four different combinations and the respective graph is generated for every combination.
 	Code : 
+
+![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab1%20_%20deep%20learning/screenshots/logistic/q1_code1.jpeg)
