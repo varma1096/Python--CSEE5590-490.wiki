@@ -18,7 +18,9 @@ To implement the Logistic Regression with data set and generate a graph in tenso
 
 Methods: 
 1.Using entropy to minimize error. 
+
 2.Using Different Optimizers
+
 3.Constructing the model using Softmax.
 
 
@@ -34,9 +36,13 @@ Workflow:
 Dataset : 
 Used the Diabetes dataset.
 Parameters:
+
 • Learning_rate
+
 • Training_epochs
+
 • Batch_size
+
 • Display_step
 
 Evaluation and Discussion:
@@ -88,29 +94,46 @@ To implement the Word Embeddings with data set and generate a graph in tensorboa
 
 
 Approach: 
+
 1.Build Word Counts and Create Word data and Vocab. 
+
 2. Embeddings for input.
+
 3.Trying out Different Optimizers for best results.
+
 4.Cosine Similarities.
 
 
 Workflow:
+
 1.Reading the data set.
+
 2. Turning the already created Word Data and Vocab into a numpy array.
+
 3. Backtracking at the end of the batch to avoid skipping words.
+
 4.Running the Optimizer and computing Average NCE loss for the batch.
+
 5. Computing Cosine similarity between minibatch examples and all embeddings.
+
 6.Visualizing the results and changing the hyper parameters to test the model again.
 
 
 Dataset : 
 Created a own dataset to implement this task. 
+
 Parameters:
+
 • Learning_rate
+
 • Training_epochs
+
 • Batch_size
+
 • Embedding_Size
+
 • Vocab_size
+
 • Display_step
 
 
