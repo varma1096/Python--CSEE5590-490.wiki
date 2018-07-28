@@ -4,8 +4,8 @@
 **Member 1 :** Rajiv Varma Chithari Amaravathi
 class ID :4
 
-**Member 2 :**Aravind Sheri
-class ID :4
+**Member 2 :** Aravind Sheri
+class ID :31
 
 ## Question 1 :
 
@@ -46,19 +46,9 @@ To implement the Text classification with CNN model data set and generate a grap
 Used the Artificial Intelligence dataset and executed using AdaDelta Optimizer and also trying out different combinations of the parameters and generated a graph.
 
 
+**Code : **
 
 
-
-
-
-
-
-
-
-
-Code : 
-
-cnn
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN/Code_CNN1.PNG)
 
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN/Code_CNN2.PNG)
@@ -71,6 +61,8 @@ cnn
 
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN/Code_train4.PNG)
 
+**OUTPUT :**
+
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN/Output_Set-1.PNG)
 
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN/Output_Set-2.PNG)
@@ -78,11 +70,60 @@ cnn
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN/Output_Set-3.PNG)
 
 
-GRAPH:
+**GRAPH:**
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN/CNN_TextClassification_Graph.PNG)
 
 
+# Question 2:
 
+
+**INTRODUCTION:**
+A recurrent neural network (RNN) is a class of artificial neural network where connections between nodes form a directed graph in a sequence. This allows it to exhibit dynamic temporal behavior for a time sequence. It has several variants including LSTMs, GRUs and Bidirectional RNNs
+
+**Objective:**
+To implement the Text classification with RNN model data set and generate a graph in tensorboard each time by changing the parameters like learning rate, training_iters, display_step and observe the results.
+
+**Methods:** 
+
+1.Text Classification with RNN using Tensorflow.
+
+**Workflow:**
+
+1.Reading the data set for training.
+
+2.Defining the different parameters such as HyperParameters.
+
+3.Giving the Graph input and calculating weights and biases.
+
+4.Defining the RNN model by passing weights, biases and Graph input. 
+
+5. Calculating the loss and using one of the Optimizers.
+
+6.Evaluating the model by predicting and also computing accuracy.
+
+7.Generating a Graph.
+ 
+**Dataset : **
+
+Used the Artificial Intelligence dataset.
+
+**Parameters:**
+
+• Learning Rate
+
+• Traning_iterations
+
+• display_step
+
+• n_input
+
+• n_hidden
+
+
+**Evaluation and Discussion:**
+Used the Artificial Intelligence dataset and executed using AdaDeltaOptimizer and generated a graph.
+
+**Code :** 
 rnn
 
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/RNN/Code_RNN-1.PNG)
@@ -92,7 +133,7 @@ rnn
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/RNN/Code_RNN-3.PNG)
 
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/RNN/Code_RNN-4.PNG)
-
+**OUTPUT :**
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/RNN/RNN_Output-Set1.PNG)
 
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/RNN/RNN_Output-Set2.PNG)
@@ -113,6 +154,6 @@ CNN IMAGE
 
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN_Image_Classification/Output-Set2.PNG)
 
-GRPAH 👍 
+**GRAPH : **
 
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN_Image_Classification/Graph_CNN_Image_Classification.PNG)
