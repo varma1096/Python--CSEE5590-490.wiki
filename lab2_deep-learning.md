@@ -1,25 +1,38 @@
 # DEEP LEARNING LAB 2 
 ### TEAM ID : 19 
+
 **Member 1 :** Rajiv Varma Chithari Amaravathi
 class ID :4
+
 **Member 2 :**Aravind Sheri
 class ID :4
+
 ## Question 1 :
+
 **INTRODUCTION:**
 CNN is a type of advanced artificial neural network which differs from regular neural networks in terms of the flow of signals between neurons. The four main steps involved CNN are convolution, subsampling, activation and full connectedness.
+
 **Objective:**
 To implement the Text classification with CNN model data set and generate a graph in tensorboard each time by changing the parameters like learning rate, training epochs , number of steps and observe the results.
+
 **Methods:** 
 1.Text Classification with CNN model using 
+
 **Workflow:**
 1.Reading the data set.
+
 2.Defining the different parameters such as HyperParameters, Training Parameters and others if necessary.
+
 3.Building the vocabulary and shuffling the data randomly.
+
 4.Spliting the data into train and test set 
+
 5. Training the model and calculating accuracy,loss.
+
 6.Generating a graph.
 
 **Dataset :** Artificial Intelligence Dataset.
+
 **Parameters:**
 
 • embedding_size
