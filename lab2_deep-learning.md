@@ -2,9 +2,11 @@
 ### TEAM ID : 19 
 
 **Member 1 :** Rajiv Varma Chithari Amaravathi
+
 class ID :4
 
 **Member 2 :** Aravind Sheri
+
 class ID :31
 
 ## Question 1 :
@@ -103,7 +105,7 @@ To implement the Text classification with RNN model data set and generate a grap
 
 7.Generating a Graph.
  
-**Dataset : **
+**Dataset :**
 
 Used the Artificial Intelligence dataset.
 
@@ -141,6 +143,39 @@ rnn
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/RNN/RNN_Output-Set3.PNG)
 
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/RNN/RNN_Text_Classification_Graph.PNG)
+
+
+# Question 3:
+
+**INTRODUCTION:**
+
+A CNN will learn to recognize patterns across space. It will learn to recognize components of an image (e.g., lines, curves, etc.) and then learn to combine these components to recognize larger structures (e.g., faces, objects, etc.) and RNN will similarly learn to recognize patterns across time.
+Difference between CNN and RNN :
+
+**CNN:**
+1.	CNN take a fixed size input and generate fixed-size outputs.
+2.	CNN is a type of feed-forward artificial neural network - are variations of multilayer perceptrons which are designed to use minimal amounts of preprocessing.
+3.	CNNs use connectivity pattern between its neurons is inspired by the organization of the animal visual cortex, whose individual neurons are arranged in such a way that they respond to overlapping regions tiling the visual field.
+4.	CNNs are ideal for images and videos processing.
+
+**RNN:**
+1.	RNN can handle arbitrary input/output lengths.
+2.	RNN unlike feedforward neural networks - can use their internal memory to process arbitrary sequences of inputs.
+3.	Recurrent neural networks use time-series information. I.e. what I spoke last will impact what I will speak text.
+4.	RNNs are ideal for text and speech analysis.
+
+
+
+**Objective:**
+
+Compare the results of CNN and RNN/LSTM models for the text classification (same dataset for 2 models to compare) and explain which model would be the best one.
+
+
+
+**Evaluation and Discussion :**
+
+After running both the models with different Optimizers and learning rates. We Obtained  the results shown below.
+CNN would preferably the best model.
 
 
 
