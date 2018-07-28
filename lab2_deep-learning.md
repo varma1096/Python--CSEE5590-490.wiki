@@ -177,10 +177,60 @@ Compare the results of CNN and RNN/LSTM models for the text classification (same
 After running both the models with different Optimizers and learning rates. We Obtained  the results shown below.
 CNN would preferably the best model.
 
+**EXCEL SHEET**
+https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN/CNN_RNN_Comparisions.xlsx
+
+# Question 4:
+**INTRODUCTION:**
+
+Convolutional Neural Networks are a form of Feedforward Neural Networks.The first part consists of Convolutional and max-pooling layers which act as the feature extractor. The second part consists of the fully connected layer which performs non-linear transformations of the extracted features and acts as the classifier.
+
+**Objective:**
+
+To implement the Image classification with CNN model data set and generate a graph in tensorboard. each time by changing the parameters like learning rate, training epochs , number of steps and observe the results.
+
+**Methods:** 
+
+1.Image Classification with CNN model using any one of the optimizers. 
+
+**Workflow:**
+
+1.Reading the data set.
+
+2. Conv2d is used to perform the convolution operation which is the initial step of the image classification. 
+
+3.Maxpooling which is used for pooling operation.
+
+4.Reshaping the images. 
+
+5. Calculating probabilities ,cross entropy and training it using the Optimizer.
+
+6.Generating a graph.
+
+**Dataset : **
+Used the flowers-recognition image dataset.
+
+**Parameters:**
+
+• Strides
+
+• Bias_Variable 
+
+• Weight_Variable
+
+• Batch_size
+
+• dropout_keep_prob
 
 
-CNN IMAGE 
+**Evaluation and Discussion:**
+Used the Flower Recognition dataset and executed using AdaGradOptimizer and generated a graph.
 
+
+
+
+
+**CODE :******
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN_Image_Classification/Image_CNN_Code1.PNG)
 
 ![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN_Image_Classification/Image_CNN_Code2.PNG)
