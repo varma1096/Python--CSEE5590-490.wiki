@@ -180,6 +180,8 @@ CNN would preferably the best model.
 **EXCEL SHEET**
 https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/document/CNN/CNN_RNN_Comparisions.xlsx
 
+![](https://github.com/varma1096/Python--CSEE5590-490/blob/master/lab2_deep_learning/Screenshot%20(52).png)
+
 # Question 4:
 **INTRODUCTION:**
 
@@ -207,7 +209,7 @@ To implement the Image classification with CNN model data set and generate a gra
 
 6.Generating a graph.
 
-**Dataset : **
+**Dataset:**
 Used the flowers-recognition image dataset.
 
 **Parameters:**
